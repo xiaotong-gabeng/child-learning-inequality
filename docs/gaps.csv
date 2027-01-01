@@ -1,0 +1,21 @@
+skill,sex,contrast,2019_pp,2024-25_pp,change_pp
+Numeracy,Boys,Richest minus poorest,34.1,34.0,-0.1
+Numeracy,Boys,Urban minus rural,12.0,6.4,-5.6
+Numeracy,Boys,Wealth range,34.1,34.0,-0.1
+Numeracy,Girls,Richest minus poorest,39.5,38.1,-1.4
+Numeracy,Girls,Urban minus rural,12.9,6.2,-6.7
+Numeracy,Girls,Wealth range,39.5,39.0,-0.5
+Numeracy,All,Richest minus poorest,36.7,36.2,-0.5
+Numeracy,All,Urban minus rural,12.5,6.3,-6.2
+Numeracy,All,Wealth range,36.7,36.4,-0.3
+Numeracy,All,Girls minus boys,-2.1,-3.0,-0.9
+Reading,Boys,Richest minus poorest,22.7,21.6,-1.1
+Reading,Boys,Urban minus rural,4.6,4.1,-0.5
+Reading,Boys,Wealth range,22.7,27.3,4.6
+Reading,Girls,Richest minus poorest,23.3,21.6,-1.7
+Reading,Girls,Urban minus rural,6.3,-0.4,-6.7
+Reading,Girls,Wealth range,23.4,26.5,3.1
+Reading,All,Richest minus poorest,22.9,21.3,-1.6
+Reading,All,Urban minus rural,5.4,1.8,-3.6
+Reading,All,Wealth range,22.9,26.8,3.9
+Reading,All,Girls minus boys,2.2,4.6,2.4

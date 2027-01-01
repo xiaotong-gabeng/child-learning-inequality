@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="414" viewBox="0 0 940 414" role="img">
+<title>Nepal, 2024–25. Share of children aged 7–14 demonstrating each skill by wealth quintile.</title>
+<rect width="940" height="414" fill="#f2f7f6"/>
+<g font-family="Arial, sans-serif" font-size="18" fill="#102e3e">
+<text x="32" y="45" font-size="25" font-weight="bold">Foundational skills by household wealth</text>
+<text x="32" y="78">Nepal  ·  2024–25  ·  Children aged 7–14  ·  Share demonstrating each skill</text>
+<text x="180" y="126" fill="#007566" font-weight="bold">Numeracy</text>
+<text x="32" y="166">Poorest</text>
+<rect x="180" y="151" width="260" height="15" fill="#dae5e5"/>
+<rect x="180" y="151" width="53.56" height="15" fill="#007566"/>
+<text x="452" y="166" fill="#007566" font-weight="bold">20.6%</text>
+<text x="32" y="208">Second</text>
+<rect x="180" y="193" width="260" height="15" fill="#dae5e5"/>
+<rect x="180" y="193" width="53.04" height="15" fill="#007566"/>
+<text x="452" y="208" fill="#007566" font-weight="bold">20.4%</text>
+<text x="32" y="250">Middle</text>
+<rect x="180" y="235" width="260" height="15" fill="#dae5e5"/>
+<rect x="180" y="235" width="70.98" height="15" fill="#007566"/>
+<text x="452" y="250" fill="#007566" font-weight="bold">27.3%</text>
+<text x="32" y="292">Fourth</text>
+<rect x="180" y="277" width="260" height="15" fill="#dae5e5"/>
+<rect x="180" y="277" width="92.30" height="15" fill="#007566"/>
+<text x="452" y="292" fill="#007566" font-weight="bold">35.5%</text>
+<text x="32" y="334">Richest</text>
+<rect x="180" y="319" width="260" height="15" fill="#dae5e5"/>
+<rect x="180" y="319" width="147.68" height="15" fill="#007566"/>
+<text x="452" y="334" fill="#007566" font-weight="bold">56.8%</text>
+<text x="560" y="126" fill="#b84e1f" font-weight="bold">Reading</text>
+<rect x="560" y="151" width="260" height="15" fill="#dae5e5"/>
+<rect x="560" y="151" width="88.66" height="15" fill="#b84e1f"/>
+<text x="832" y="166" fill="#b84e1f" font-weight="bold">34.1%</text>
+<rect x="560" y="193" width="260" height="15" fill="#dae5e5"/>
+<rect x="560" y="193" width="74.36" height="15" fill="#b84e1f"/>
+<text x="832" y="208" fill="#b84e1f" font-weight="bold">28.6%</text>
+<rect x="560" y="235" width="260" height="15" fill="#dae5e5"/>
+<rect x="560" y="235" width="90.22" height="15" fill="#b84e1f"/>
+<text x="832" y="250" fill="#b84e1f" font-weight="bold">34.7%</text>
+<rect x="560" y="277" width="260" height="15" fill="#dae5e5"/>
+<rect x="560" y="277" width="97.50" height="15" fill="#b84e1f"/>
+<text x="832" y="292" fill="#b84e1f" font-weight="bold">37.5%</text>
+<rect x="560" y="319" width="260" height="15" fill="#dae5e5"/>
+<rect x="560" y="319" width="144.04" height="15" fill="#b84e1f"/>
+<text x="832" y="334" fill="#b84e1f" font-weight="bold">55.4%</text>
+<text x="32" y="385" font-size="16">Source: Nepal MICS 2024–25, tables LN.4.1 and LN.4.2. Each track represents 100%.</text>
+</g></svg>
